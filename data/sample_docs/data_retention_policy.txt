@@ -1,0 +1,23 @@
+Lumora Systems Data Retention and Privacy Policy
+(Synthetic sample document created for TrustBench demonstrations. Lumora Systems is a fictional company.)
+
+Scope
+This policy applies to all customer and employee data processed by Lumora Systems, including data collected by Aurora X1 thermostats.
+
+Retention periods
+Thermostat telemetry data, such as temperature readings and schedules, is retained for 18 months and then deleted. Customer support chat transcripts are retained for 2 years. Financial and billing records are retained for 7 years to meet tax obligations. Job applicant data is deleted 6 months after the hiring decision unless the applicant consents to a longer period.
+
+Data subject requests
+Customers can request a copy of their personal data or ask for it to be deleted. Lumora responds to every data subject request within 30 days. Identity must be verified before any data is released or deleted.
+
+Security controls
+Customer data is encrypted at rest using AES-256 and in transit using TLS 1.3. Access to production customer data requires multi-factor authentication and is reviewed every quarter. Database backups are kept for 35 days and are stored in a separate cloud region.
+
+Data location
+All customer data for European customers is stored in data centres located in Frankfurt, Germany. Data for North American customers is stored in Oregon, United States.
+
+Sharing with third parties
+Lumora does not sell customer data. Telemetry is shared with energy utilities only when a customer opts in to a demand-response programme. Sub-processors are listed on the Lumora trust page and customers are notified 14 days before a new sub-processor is added.
+
+Breach notification
+In the event of a personal data breach, Lumora notifies the relevant supervisory authority within 72 hours of becoming aware of it. Affected customers are notified without undue delay.

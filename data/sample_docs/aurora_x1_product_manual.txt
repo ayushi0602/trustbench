@@ -1,0 +1,23 @@
+Aurora X1 Smart Thermostat - Product Manual
+(Synthetic sample document created for TrustBench demonstrations. Lumora Systems is a fictional company.)
+
+Overview
+The Aurora X1 is a smart thermostat made by Lumora Systems. It controls heating and cooling systems and learns household schedules over the first 7 days of use. The Aurora X1 connects to home Wi-Fi networks on the 2.4 GHz band only; 5 GHz networks are not supported.
+
+Hardware specifications
+The display is a 3.5-inch colour touchscreen. The device measures 92 mm by 92 mm and weighs 180 grams. The built-in temperature sensor is accurate to within 0.3 degrees Celsius. The Aurora X1 supports a temperature set-point range from 5 to 32 degrees Celsius.
+
+Power and battery
+The Aurora X1 is powered by a 24-volt C-wire from the HVAC system. A rechargeable backup battery keeps the clock and schedules running for up to 48 hours during a power cut. The backup battery fully recharges in about 3 hours once power returns.
+
+Installation
+Installation takes about 30 minutes for most homes. Before installing, switch off power to the HVAC system at the breaker. The Aurora X1 is compatible with gas, electric and heat-pump systems but is not compatible with line-voltage (120 V or 240 V) baseboard heaters. Lumora recommends professional installation for homes with more than two heating zones.
+
+Energy saving features
+Eco Mode lowers the set-point by 2 degrees Celsius in winter when nobody is home. Lumora's internal testing found Eco Mode reduced heating energy use by an average of 11 percent in a 2025 pilot with 400 homes. The monthly energy report is sent by email on the first day of each month.
+
+Warranty and support
+The Aurora X1 includes a limited warranty of 24 months from the date of purchase. The warranty covers manufacturing defects but does not cover damage caused by incorrect wiring or water exposure. Customers can extend the warranty to 48 months by registering the device within 30 days of purchase. Customer support is available by chat from 8 am to 8 pm, Monday to Saturday.
+
+Troubleshooting
+If the display shows error E12, the device has lost its Wi-Fi connection; restart the router and then hold the Aurora X1 menu button for 10 seconds. Error E31 means no power is detected on the C-wire. A factory reset is performed by holding the menu button and the back button together for 15 seconds.

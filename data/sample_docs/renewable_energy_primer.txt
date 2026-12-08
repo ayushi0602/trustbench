@@ -1,0 +1,17 @@
+Renewable Energy Primer
+(Sample educational text written for TrustBench demonstrations.)
+
+Solar photovoltaics
+Solar photovoltaic (PV) panels convert sunlight directly into electricity using semiconductor cells, most commonly made from silicon. Panels produce direct current, which an inverter converts into alternating current for use in homes and on the grid. Solar output depends on sunlight, so it is highest around midday and drops to zero at night.
+
+Wind power
+Wind turbines convert the kinetic energy of moving air into electricity. The power available in the wind increases with the cube of the wind speed, so doubling the wind speed gives about eight times more power. Offshore wind farms usually experience stronger and more consistent winds than onshore sites.
+
+Hydropower
+Hydropower generates electricity from flowing or falling water. Pumped-storage hydropower stores energy by pumping water to an upper reservoir when electricity is cheap and releasing it through turbines when demand is high.
+
+Heat pumps
+A heat pump moves heat from one place to another instead of generating heat by burning fuel. Because it moves heat, a heat pump can deliver more heat energy than the electrical energy it consumes. The ratio of heat delivered to electricity used is called the coefficient of performance.
+
+Grid integration
+Because solar and wind output varies with the weather, grids use storage, flexible demand and interconnections to balance supply and demand. Battery storage systems can respond to changes in grid frequency within milliseconds. Demand response programmes pay customers to shift electricity use away from peak periods.

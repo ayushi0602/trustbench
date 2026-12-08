@@ -1,0 +1,21 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - TRUSTBENCH_OLLAMA_BASE_URL=${TRUSTBENCH_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      - TRUSTBENCH_CORS_ORIGINS=http://localhost:5173,http://localhost:8080
+    volumes:
+      - trustbench-data:/app/data/runtime
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  trustbench-data:

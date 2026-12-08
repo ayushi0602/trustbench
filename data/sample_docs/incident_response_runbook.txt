@@ -1,0 +1,23 @@
+Lumora Cloud Platform - Incident Response Runbook
+(Synthetic sample document created for TrustBench demonstrations. Lumora Systems is a fictional company.)
+
+Severity levels
+SEV1 is a complete outage of the Lumora cloud platform or a confirmed security breach. SEV2 is a major feature outage affecting more than 10 percent of customers. SEV3 is a minor issue with a workaround available.
+
+Response targets
+For a SEV1 incident, the on-call engineer must acknowledge the page within 15 minutes. For a SEV2 incident, acknowledgement is required within 30 minutes. SEV3 issues are handled during business hours.
+
+Roles
+Every SEV1 and SEV2 incident has an Incident Commander who coordinates the response and makes decisions. A Communications Lead posts customer updates on the status page every 30 minutes during a SEV1 incident. The Incident Commander for SEV1 incidents must be a senior engineer.
+
+Escalation
+If a SEV1 incident is not mitigated within 60 minutes, the Incident Commander escalates to the VP of Engineering. Security incidents are always escalated to the Chief Information Security Officer.
+
+On-call rotation
+The on-call rotation changes every Monday at 10 am. Each engineer is on call for one week at a time, and no engineer should be on call for more than one week in any four-week period.
+
+Post-incident review
+A blameless postmortem document must be published within 5 business days after any SEV1 or SEV2 incident. The postmortem includes a timeline, root cause analysis, and action items with owners. Action items from SEV1 postmortems must be completed within 30 days.
+
+Tools
+Alerts are routed through the paging system. Incident discussion happens in a dedicated incident chat channel created for each incident. Dashboards for latency, error rate and saturation are linked from the runbook home page.

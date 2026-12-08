@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Node
+node_modules/
+frontend/dist/
+# Runtime data (SQLite DB, uploads) - regenerated locally
+data/runtime/
+# Env
+.env
+.DS_Store
+frontend/tsconfig.tsbuildinfo

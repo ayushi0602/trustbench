@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "model_type": "random_forest",
+    "trained_at": "2026-12-08T13:07:56+00:00",
+    "seed": 42,
+    "split": {
+      "train_rows": 208,
+      "validation_rows": 95,
+      "test_rows": 83,
+      "train_groups": 26,
+      "validation_groups": 9,
+      "test_groups": 9,
+      "method": "GroupShuffleSplit by question (no leakage)"
+    },
+    "validation_macro_f1": {
+      "logistic_regression": 0.8894,
+      "random_forest": 0.8985
+    },
+    "cv_macro_f1_mean": 0.9152,
+    "cv_macro_f1_std": 0.0367,
+    "test_macro_f1": 0.8983,
+    "test_accuracy": 0.9036,
+    "rule_fallback_test_macro_f1": 0.8852,
+    "dataset": {
+      "rows": 386,
+      "label_counts": {
+        "Unreliable": 170,
+        "Needs Review": 144,
+        "Reliable": 72
+      },
+      "synthetic": true,
+      "disclosure": "Synthetic, construction-labelled data: 12 answer variants (verbatim, paraphrase, missing/wrong citation, partial hallucination, numeric contradiction, partial contradiction, fabricated, uncited fabrication, off-topic answer, retrieval miss, evidence gap) generated from 36 QA pairs + 8 out-of-scope questions over a small fictional sample corpus. Metrics measure separation of these constructed variants only - not real-world performance."
+    }
+  },
+  "test_classification_report": {
+    "Reliable": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1-score": 0.875,
+      "support": 16.0
+    },
+    "Needs Review": {
+      "precision": 0.8529411764705882,
+      "recall": 0.90625,
+      "f1-score": 0.8787878787878788,
+      "support": 32.0
+    },
+    "Unreliable": {
+      "precision": 0.9696969696969697,
+      "recall": 0.9142857142857143,
+      "f1-score": 0.9411764705882353,
+      "support": 35.0
+    },
+    "accuracy": 0.9036144578313253,
+    "macro avg": {
+      "precision": 0.899212715389186,
+      "recall": 0.8985119047619047,
+      "f1-score": 0.8983214497920381,
+      "support": 83.0
+    },
+    "weighted avg": {
+      "precision": 0.9064278504391899,
+      "recall": 0.9036144578313253,
+      "f1-score": 0.9043661276120525,
+      "support": 83.0
+    }
+  },
+  "test_confusion_matrix": {
+    "labels": [
+      "Reliable",
+      "Needs Review",
+      "Unreliable"
+    ],
+    "matrix": [
+      [
+        14,
+        2,
+        0
+      ],
+      [
+        2,
+        29,
+        1
+      ],
+      [
+        0,
+        3,
+        32
+      ]
+    ]
+  },
+  "explanation": {
+    "type": "impurity-based feature importance",
+    "values": {
+      "retrieval_relevance": 0.0225,
+      "evidence_coverage": 0.214,
+      "citation_coverage": 0.3217,
+      "factual_consistency": 0.0787,
+      "context_sufficiency": 0.0322,
+      "answer_relevance": 0.1287,
+      "contradiction_count": 0.0581,
+      "unsupported_claim_count": 0.1132,
+      "unsupported_number_count": 0.0308
+    }
+  }
+}

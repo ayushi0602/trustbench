@@ -1,0 +1,46 @@
+{
+  "rows": 386,
+  "attribution_accuracy": 0.8917,
+  "attribution_cases": 314,
+  "clean_false_positive_rate": 0.0417,
+  "clean_cases": 72,
+  "per_category_accuracy": {
+    "Citation Failure": 0.9861,
+    "Evidence Failure": 0.375,
+    "Generation Failure": 0.8838,
+    "Retrieval Failure": 0.8611
+  },
+  "confusion": {
+    "Citation Failure": {
+      "Citation Failure": 71,
+      "Evidence Failure": 0,
+      "Generation Failure": 3,
+      "Retrieval Failure": 4
+    },
+    "Evidence Failure": {
+      "Citation Failure": 0,
+      "Evidence Failure": 3,
+      "Generation Failure": 0,
+      "Retrieval Failure": 0
+    },
+    "Generation Failure": {
+      "Citation Failure": 0,
+      "Evidence Failure": 5,
+      "Generation Failure": 175,
+      "Retrieval Failure": 1
+    },
+    "None": {
+      "Citation Failure": 1,
+      "Evidence Failure": 0,
+      "Generation Failure": 20,
+      "Retrieval Failure": 0
+    },
+    "Retrieval Failure": {
+      "Citation Failure": 0,
+      "Evidence Failure": 0,
+      "Generation Failure": 0,
+      "Retrieval Failure": 31
+    }
+  },
+  "note": "Measured on synthetic, construction-labelled cases built from the sample corpus. Not an estimate of real-world performance."
+}

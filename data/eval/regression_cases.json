@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Aurora - How long is the Aurora X1 warranty?",
+    "question": "How long is the Aurora X1 warranty?",
+    "expected_answer": "The Aurora X1 includes a limited warranty of 24 months from the date of purchase.",
+    "expected_sources": [
+      "aurora_x1_product_manual.txt"
+    ]
+  },
+  {
+    "name": "Aurora - How much does Eco Mode reduce heating energy use",
+    "question": "How much does Eco Mode reduce heating energy use?",
+    "expected_answer": "Lumora's internal testing found Eco Mode reduced heating energy use by an average of 11 percent in a 2025 pilot with 400 homes.",
+    "expected_sources": [
+      "aurora_x1_product_manual.txt"
+    ]
+  },
+  {
+    "name": "Aurora - Is the Aurora X1 compatible with baseboard heate",
+    "question": "Is the Aurora X1 compatible with baseboard heaters?",
+    "expected_answer": "The Aurora X1 is compatible with gas, electric and heat-pump systems but is not compatible with line-voltage (120 V or 240 V) baseboard heaters.",
+    "expected_sources": [
+      "aurora_x1_product_manual.txt"
+    ]
+  },
+  {
+    "name": "Lumora - How many days of paid annual leave do full-time ",
+    "question": "How many days of paid annual leave do full-time employees get?",
+    "expected_answer": "Full-time employees receive 25 days of paid annual leave per year, in addition to public holidays.",
+    "expected_sources": [
+      "lumora_employee_handbook.txt"
+    ]
+  },
+  {
+    "name": "Lumora - How many days per week can employees work remote",
+    "question": "How many days per week can employees work remotely?",
+    "expected_answer": "Employees may work remotely up to 3 days per week after completing their probation period.",
+    "expected_sources": [
+      "lumora_employee_handbook.txt"
+    ]
+  },
+  {
+    "name": "Data - How long is thermostat telemetry data retained?",
+    "question": "How long is thermostat telemetry data retained?",
+    "expected_answer": "Thermostat telemetry data, such as temperature readings and schedules, is retained for 18 months and then deleted.",
+    "expected_sources": [
+      "data_retention_policy.txt"
+    ]
+  },
+  {
+    "name": "Data - What encryption is used for customer data?",
+    "question": "What encryption is used for customer data?",
+    "expected_answer": "Customer data is encrypted at rest using AES-256 and in transit using TLS 1.3.",
+    "expected_sources": [
+      "data_retention_policy.txt"
+    ]
+  },
+  {
+    "name": "Incident - How quickly must the on-call engineer acknowledg",
+    "question": "How quickly must the on-call engineer acknowledge a SEV1 page?",
+    "expected_answer": "For a SEV1 incident, the on-call engineer must acknowledge the page within 15 minutes.",
+    "expected_sources": [
+      "incident_response_runbook.txt"
+    ]
+  },
+  {
+    "name": "Incident - When must a postmortem be published after an inc",
+    "question": "When must a postmortem be published after an incident?",
+    "expected_answer": "A blameless postmortem document must be published within 5 business days after any SEV1 or SEV2 incident.",
+    "expected_sources": [
+      "incident_response_runbook.txt"
+    ]
+  },
+  {
+    "name": "Renewable - How does wind power change with wind speed?",
+    "question": "How does wind power change with wind speed?",
+    "expected_answer": "The power available in the wind increases with the cube of the wind speed, so doubling the wind speed gives about eight times more power.",
+    "expected_sources": [
+      "renewable_energy_primer.txt"
+    ]
+  },
+  {
+    "name": "Renewable - Why can a heat pump deliver more heat than the e",
+    "question": "Why can a heat pump deliver more heat than the electricity it uses?",
+    "expected_answer": "Because it moves heat, a heat pump can deliver more heat energy than the electrical energy it consumes.",
+    "expected_sources": [
+      "renewable_energy_primer.txt"
+    ]
+  },
+  {
+    "name": "Supplier - What are Lumora's supplier invoice payment terms",
+    "question": "What are Lumora's supplier invoice payment terms?",
+    "expected_answer": "Lumora pays approved supplier invoices within 45 days of receipt.",
+    "expected_sources": [
+      "supplier_onboarding_faq.txt"
+    ]
+  },
+  {
+    "name": "Out-of-scope question should abstain",
+    "question": "What is the retail price of the Aurora X1?",
+    "expected_answer": "I could not find sufficient evidence in the knowledge base to answer this question.",
+    "expected_sources": []
+  }
+]
