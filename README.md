@@ -347,16 +347,26 @@ trustbench/
 ```
 
 ## Screenshots
-Capture screenshots of your own running instance and save them in `docs/screenshots/` with the file
-names below. They will then render here.
+Captured from a local run with the sample dataset loaded (extractive mode, no LLM).
 
-| Dashboard | RAG Playground |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Playground](docs/screenshots/playground.png) |
-| **Failure Analysis** | **Security Testing** |
-| ![Failures](docs/screenshots/failures.png) | ![Security](docs/screenshots/security.png) |
-| **Regression Testing** | **Classifier model card** |
-| ![Regression](docs/screenshots/regression.png) | ![Model card](docs/screenshots/model-card.png) |
+### Dashboard
+![Dashboard: KPIs, label distribution, coverage trend, failure categories and regression history](docs/screenshots/dashboard.png)
+
+### RAG Playground
+An answer with its reliability assessment, claim-level analysis and the retrieved evidence shown separately.
+![RAG Playground](docs/screenshots/playground.png)
+
+### Failure Analysis
+![Failure Analysis](docs/screenshots/failures.png)
+
+### Security Testing
+![Security Testing: 10/11 passed, SEC-09 is a documented detector gap](docs/screenshots/security.png)
+
+### Regression Testing
+![Regression Testing](docs/screenshots/regression.png)
+
+### Classifier model card
+![Classifier model card: per-class metrics, confusion matrix and feature importance](docs/screenshots/model-card.png)
 
 ## Limitations & future improvements
 **Limitations (be explicit about these in an interview):**

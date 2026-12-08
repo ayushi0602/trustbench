@@ -120,7 +120,7 @@ export function ClaimsTable({ ev }: { ev: Evaluation }) {
         <tbody>
           {ev.claims.map((c, i) => (
             <tr key={i}>
-              <td className="max-w-xs">
+              <td className="min-w-[14rem] max-w-xs">
                 <div className="flex gap-1.5">
                   {c.supported ? <CheckCircle2 className="mt-0.5 h-4 w-4 flex-none text-emerald-500" /> : <XCircle className="mt-0.5 h-4 w-4 flex-none text-rose-500" />}
                   <span className="text-slate-800">{c.text}</span>
